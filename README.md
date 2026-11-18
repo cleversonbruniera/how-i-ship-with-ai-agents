@@ -28,4 +28,4 @@ The code behind it is private because it runs real businesses. The method is not
 
 It is not a framework or a tool. It is a set of habits, written down because they were each paid for with a bad night. Take what is useful.
 
-License: CC BY 4.0 for the documents.
+License: MIT.
